@@ -1,6 +1,6 @@
 # EMPTY SKIES — Middle East airspace collapse, 27 Feb – 3 Mar 2026
 
-[![The Empty Skies console: live aircraft and routes over the UK on satellite imagery](docs/hero.jpg)](https://empty-skies.vercel.app)
+[![Empty Skies at 05:30 UTC on 28 February: Iran, Iraq, Kuwait and the UAE closed in red, diverting flights in orange](docs/hero.jpg)](https://empty-skies.vercel.app)
 
 An interactive, animated reconstruction of commercial flight disruption over the
 Middle East during Operation Epic Fury. One self-contained HTML file, no build
