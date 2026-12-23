@@ -27,7 +27,7 @@ Querying `/states/all` at 30-minute intervals across 27 Feb – 3 Mar 2026 retur
 400 on every single call. Historical state vectors live in OpenSky's
 **Trino/MinIO** interface, not the REST API.
 
-**2. The username/password in the prompt is the retired auth scheme.** OpenSky
+**2. Username and password is the retired auth scheme.** OpenSky
 moved to OAuth2 `client_credentials`. You need a `client_id` / `client_secret`
 from [your API client page](https://opensky-network.org/my-opensky/api-client).
 
